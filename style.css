@@ -12,3 +12,15 @@ h1{
     text-align: center;
 
 }
+
+.carousel-inner img {
+    width: 700px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+#carouselStackedBottom {
+    width: 400px;
+    margin: auto;
+}
