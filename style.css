@@ -1,3 +1,14 @@
-body{
-    background-image: url("");
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-76nSlSeI72CPJwoG32zI54KsIiZAghrYtoqYPVGesg&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1{
+    color:crimson;
+    font-size: 150px;
+    text-align: center;
+
 }
