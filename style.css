@@ -30,4 +30,22 @@ h1{
     font-size: 35px;
 }
 
+.Table{
+    border-color: hotpink;
+    border: 10px;
+}
+
+img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+table {
+    border: 3px solid deeppink !important;
+}
+
+th, td {
+    border: 2px solid deeppink !important;
+}
 
