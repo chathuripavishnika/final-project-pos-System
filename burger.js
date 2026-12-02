@@ -1,6 +1,7 @@
 
 let burgerCart = [];
 
+
 function addBurger(name, price) {
 
     let existing = burgerCart.find(item => item.name === name);
@@ -17,6 +18,8 @@ function addBurger(name, price) {
 
     displayBurgerCart();
 }
+
+
 
 function displayBurgerCart() {
 
@@ -35,6 +38,7 @@ function displayBurgerCart() {
         cart.innerHTML += `
             <tr>
                 <td>${item.name}</td>
+
                 <td>Rs. ${item.price}</td>
 
                 <td>
@@ -49,7 +53,7 @@ function displayBurgerCart() {
 
                 <td>
                     <button class="btn btn-danger btn-sm"
-                        onclick="removeBurger(${index})">
+                    onclick="removeBurger(${index})">
                         Remove
                     </button>
                 </td>
@@ -60,16 +64,21 @@ function displayBurgerCart() {
     document.getElementById("burgerTotal").innerText = total;
 }
 
+
+
 function changeBurgerQty(index, amount) {
 
     burgerCart[index].quantity += amount;
 
     if (burgerCart[index].quantity <= 0) {
+
         burgerCart.splice(index, 1);
     }
 
     displayBurgerCart();
 }
+
+
 
 function removeBurger(index) {
 
@@ -78,17 +87,23 @@ function removeBurger(index) {
     displayBurgerCart();
 }
 
+
+
 function generateBurgerBill() {
 
     let customer = document.getElementById("burgerCustomer").value.trim();
 
     if (customer === "") {
+
         alert("Please enter customer name!");
+
         return;
     }
 
     if (burgerCart.length === 0) {
+
         alert("Please select a burger!");
+
         return;
     }
 
@@ -96,6 +111,7 @@ function generateBurgerBill() {
 
     let details = `
         <table class="table table-bordered text-center">
+
             <tr>
                 <th>Burger</th>
                 <th>Price</th>
@@ -122,13 +138,12 @@ function generateBurgerBill() {
 
     details += "</table>";
 
+   
     document.getElementById("burgerBillName").innerText = customer;
 
-    document.getElementById("burgerOrderId").innerText =
-        "BUR" + Date.now();
+    document.getElementById("burgerOrderId").innerText = "BUR" + Date.now();
 
-    document.getElementById("burgerDate").innerText =
-        new Date().toLocaleString();
+    document.getElementById("burgerDate").innerText = new Date().toLocaleString();
 
     document.getElementById("burgerBillDetails").innerHTML = details;
 
@@ -140,3 +155,4 @@ function generateBurgerBill() {
         behavior: "smooth"
     });
 }
+
