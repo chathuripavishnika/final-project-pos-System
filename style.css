@@ -1,5 +1,5 @@
 body {
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-76nSlSeI72CPJwoG32zI54KsIiZAghrYtoqYPVGesg&s=10");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRexRIGPcbVw_5_RTJju0ROP6XvMmg9O3pEtXaTk4gXZw&s=10");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -24,3 +24,10 @@ h1{
     width: 400px;
     margin: auto;
 }
+
+.text-center{
+    color: deeppink;
+    font-size: 35px;
+}
+
+

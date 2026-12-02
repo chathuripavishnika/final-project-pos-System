@@ -1,14 +1,286 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>BurgerZone</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
+
 <body>
+
+    <h1 class="text-center mt-4">🍔 Welcome to BurgerZone 🍔</h1>
+
+    <h3 class="text-center mt-3">Explore Our Burger Menu</h3>
+
+    <br>
+
     
-  <center><a href="Pizza.html">go to Second page</a></center>  
-    <script src="app.js"></script>
+    <div class="container">
+
+        <div class="row g-4">
+
+           
+
+            <div class="col-md-4">
+
+                <div class="card shadow text-center">
+
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+                        class="card-img-top drink-img">
+
+                    <div class="card-body">
+
+                        <h5>Classic Burger</h5>
+
+                        <p>Rs. 850</p>
+
+                        <button style="color: black; background-color: deeppink;" class="btn btn-success"
+                            onclick="addBurger('Classic Burger',850)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+
+            <div class="col-md-4">
+
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRutH3oDJZUvQBlUrowFZJTJuAbKb_BtCzlS2DFL-_Uyw&s=10" w="400"
+                        class="card-img-top drink-img">
+
+                    <div class="card-body">
+
+                        <h5>Cheese Burger</h5>
+
+                        <p>Rs. 1050</p>
+
+                        <button style="color: black; background-color: deeppink;" class="btn btn-success"
+                            onclick="addBurger('Cheese Burger',1050)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+           
+
+            <div class="col-md-4">
+
+                <div class="card shadow text-center">
+
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600"
+                        class="card-img-top drink-img">
+
+                    <div class="card-body">
+
+                        <h5>Chicken Burger</h5>
+
+                        <p>Rs. 1200</p>
+
+                        <button style="color: black;background-color: deeppink;" class="btn btn-success"
+                            onclick="addBurger('Chicken Burger',1200)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-md-4">
+
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3dheLYAgUc4AMDCjoRB_FT8qTqwiUGwayfMutVAdbjQ&s=10" w="300"
+                        class="card-img-top drink-img">
+
+                    <div class="card-body">
+
+                        <h5>Veggie Burger</h5>
+
+                        <p>Rs. 1100</p>
+
+                        <button style="color: black; background-color: deeppink;" class="btn btn-success"
+                            onclick="addBurger('Chicken Burger',1100)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+             <div class="col-md-4">
+
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe32iytf6RMSveGE2YJY9V-D2i5gRuzy2UChNGT1pgBQ&s=10" w="300"
+                        class="card-img-top drink-img">
+
+                    <div class="card-body">
+
+                        <h5>Smash Burger</h5>
+
+                        <p>Rs. 1300</p>
+
+                        <button style="color: black; background-color: deeppink;" class="btn btn-success"
+                            onclick="addBurger('Chicken Burger',1300)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-md-4">
+
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnz_G6Q3G0Nzbw0sLlIJ_dgg-OHLg6_2cZXdDkAWEVZA&s=10" w="700"
+                        class="card-img-top drink-img">
+
+                    <div class="card-body">
+
+                        <h5>Crunchy Fried Chicken Burger</h5>
+
+                        <p>Rs. 1500</p>
+
+                        <button style="color: black; background-color: deeppink;" class="btn btn-success"
+                            onclick="addBurger('Chicken Burger',1500)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+   
+
+    <div class="container">
+
+        <div class="card shadow p-4">
+
+            <h2 class="text-center">🛒 Your Burger Cart</h2>
+
+            <table class="table table-bordered text-center mt-3">
+
+                <thead>
+                    <tr>
+                        <th>Burger Name</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+
+                <tbody id="burgerCart"></tbody>
+
+            </table>
+
+            <h4 class="text-end">
+                Total: Rs. <span id="burgerTotal">0</span>
+            </h4>
+
+            <input type="text" id="burgerCustomer"
+                class="form-control mb-3"
+                placeholder="Enter Customer Name">
+
+            <button style="color: black; background-color: deeppink;" class="btn btn-primary"
+                onclick="generateBurgerBill()">
+                Generate Bill
+            </button>
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+   
+
+    <div class="container mb-5">
+
+        <div class="card shadow p-4"
+            id="burgerBill" style="display:none">
+
+            <h2 class="text-center">🧾 Burger Customer Bill</h2>
+
+            <hr>
+
+            <p>Customer: <span id="burgerBillName"></span></p>
+
+            <p>Order ID: <span id="burgerOrderId"></span></p>
+
+            <p>Date: <span id="burgerDate"></span></p>
+
+            <div id="burgerBillDetails"></div>
+
+            <hr>
+
+            <h4 class="text-end">
+                Total: Rs. <span id="burgerBillTotal"></span>
+            </h4>
+
+            <button style="color: azure; background-color: deeppink;" class="btn btn-dark"
+                onclick="window.print()">
+                Print Bill
+            </button>
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <center>
+        <a href="Pizza.html">Go to Second Page</a>
+    </center>
+
+    <script src="burger.js"></script>
+
 </body>
 </html>
+```
