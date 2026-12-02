@@ -1,7 +1,4 @@
-
 let drinkCart = [];
-
-
 
 function addDrink(name, price) {
 
