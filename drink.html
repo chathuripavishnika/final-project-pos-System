@@ -1,14 +1,264 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>DrinkZone</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
+
 <body>
-    
-    <center><a href="index.html">go to Main Page</a></center>
-    <script src="app.js"></script>
+
+    <h1 class="text-center mt-4">🥤 Welcome to DrinkZone 🥤</h1>
+
+    <h3 class="text-center mt-3">Explore Our Drink Menu</h3>
+
+    <br>
+
+   
+    <div class="container">
+
+        <div class="row g-4">
+
+           
+
+            <div class="col-md-4">
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd0AhDSAGkCEw0y0huAi1WFLkTgbnoUGd92fZKXslvbQ&s=10"
+                        class="card-img-top drink-img" alt="Orange Juice">
+
+                    <div class="card-body">
+
+                        <h5>Fresh Orange Juice</h5>
+
+                        <p>Rs. 450</p>
+
+                        <button style="color:black; background-color:deeppink;"
+                            class="btn"
+                            onclick="addDrink('Fresh Orange Juice',450)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+           
+
+            <div class="col-md-4">
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIWZbwHbnulwA6OUCZyyXMfsPUhcKWSjIfo0V1oacMsw&s=10"
+                        class="card-img-top drink-img" alt="Chocolate Milkshake">
+
+                    <div class="card-body">
+
+                        <h5>Chocolate Milkshake</h5>
+
+                        <p>Rs. 650</p>
+
+                        <button style="color:black; background-color:deeppink;"
+                            class="btn"
+                            onclick="addDrink('Chocolate Milkshake',650)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="col-md-4">
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKJJtb7Z_i36PDAIoF-3BqjvwOIG7NSW_wjh_sy3RdmA&s=10"
+                        class="card-img-top drink-img" alt="Lemon Juice">
+
+                    <div class="card-body">
+
+                        <h5>Fresh Lemon Juice</h5>
+
+                        <p>Rs. 350</p>
+
+                        <button style="color:black; background-color:deeppink;"
+                            class="btn"
+                            onclick="addDrink('Fresh Lemon Juice',350)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS613vdBZRqWblB76tnpKY2O1VKAPp8as6Sxb9BADbXdA&s=10"
+                        class="card-img-top drink-img" alt="Lemon Juice">
+
+                    <div class="card-body">
+
+                        <h5>Milkshakes</h5>
+
+                        <p>Rs. 550</p>
+
+                        <button style="color:black; background-color:deeppink;"
+                            class="btn"
+                            onclick="addDrink('Milkshakes',550)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+                <div class="col-md-4">
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1UhAA19S8xtFN693Hg-aUja3Sbf8Po9cbX018cT5abw&s=10"
+                        class="card-img-top drink-img" alt="Lemon Juice">
+
+                    <div class="card-body">
+
+                        <h5>Iced Coffee</h5>
+
+                        <p>Rs. 250</p>
+
+                        <button style="color:black; background-color:deeppink;"
+                            class="btn"
+                            onclick="addDrink('Iced Coffee',250)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="col-md-4">
+                <div class="card shadow text-center">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6OewAb67pQ7kEDQcD0cMCO1C-6_McIVzDMnEtD10thg&s=10"
+                        class="card-img-top drink-img" alt="Lemon Juice">
+
+                    <div class="card-body">
+
+                        <h5>Watermelon Juice</h5>
+
+                        <p>Rs. 200</p>
+
+                        <button style="color:black; background-color:deeppink;"
+                            class="btn"
+                            onclick="addDrink('Watermelon Juice',200)">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+            
+
+           ```html
+<div class="container">
+
+    <div class="card shadow p-4">
+
+        <h2 class="text-center">🛒 Your Drink Cart</h2>
+
+        <table class="table table-bordered text-center mt-3">
+
+            <thead>
+                <tr>
+                    <th>Drink Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+
+            <tbody id="drinkCart"></tbody>
+
+        </table>
+
+        <h4 class="text-end">
+            Total: Rs. <span id="drinkTotal">0</span>
+        </h4>
+
+        <input style="color: black; background-color: pink;"
+            type="text" id="drinkCustomer"
+            class="form-control mb-3"
+            placeholder="Enter Customer Name">
+
+        <button style="color: black; background-color: deeppink;"
+            class="btn"
+            onclick="generateDrinkBill()">
+
+            Generate Bill
+
+        </button>
+
+    </div>
+</div>
+
+<br><br>
+
+
+
+<div class="container mb-5">
+
+    <div class="card shadow p-4"
+        id="drinkBill" style="display:none">
+
+        <h2 class="text-center">🧾 Drink Customer Bill</h2>
+
+        <hr>
+
+        <p>Customer Name: <span id="drinkBillName"></span></p>
+
+        <p>Order ID: <span id="drinkOrderId"></span></p>
+
+        <p>Date: <span id="drinkDate"></span></p>
+
+        <div id="drinkBillDetails"></div>
+
+        <hr>
+
+        <h4 class="text-end">
+            Total Amount: Rs. <span id="drinkBillTotal"></span>
+        </h4>
+
+        <button style="color: black; background-color: deeppink;"
+            class="btn"
+            onclick="window.print()">
+
+            Print Bill
+
+        </button>
+
+    </div>
+</div>
+
+<br>
+
+<center>
+    <a href="index.html">Go to Main Page</a>
+</center>
+
+<script src="drink.js"></script>
+
 </body>
 </html>
